@@ -1,7 +1,9 @@
 https://t.me/proxy?server=akenai.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b
 https://t.me/proxy?server=edge.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d
+https://t.me/proxy?server=lemon.heronglade.space&port=443&secret=ee0b9d1429d658f24858b7e21f0f7a6871786170692e6f7a6f6e2e7275
 https://t.me/proxy?server=mt1-ge.sharedocs.online&port=443&secret=ee90ed4263c6ea40b404f7a926a8d2cf526d74312d67652e7368617265646f63732e6f6e6c696e65
 https://t.me/proxy?server=pinklove.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b
+https://t.me/proxy?server=pub.ultra-fast.cc&port=443&secret=ee79a1254c1ed084dcc8eb76ffc4be6b1d7075622e756c7472612d666173742e6363
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
 https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70
 https://t.me/proxy?server=tg2.x6.homes&port=443&secret=dd9d137443c118caab90485732ae358230
@@ -12,4 +14,6 @@ https://t.me/webproxy?server=edge.tarquelin.com&secret=dd106644f7d1af2eecccb3b88
 https://t.me/webproxy?server=kokor.win&secret=dde5544cb710bae52b8bcbc05375921c16
 https://t.me/webproxy?server=mtproto.win&secret=dde5544cb710bae52b8bcbc05375921c16
 https://t.me/webproxy?server=polenne.xyz&secret=ddb39767f6c1ef9b70413ff72e61f5bea0
+https://t.me/webproxy?server=prismcache.co.uk&secret=dd5c89ab20266ce759f96a0745b63d7cdf
 https://t.me/webproxy?server=robhack.dev%2Fljkdta2vatkfazjg&secret=cMRErNo_hetbPIpe3hD8GHo
+https://t.me/webproxy?server=stream.crocnet.io&secret=ddef94bb4a23cf333326a7fd8aad5c679e
