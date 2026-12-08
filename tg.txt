@@ -1,5 +1,5 @@
-https://t.me/proxy?server=akenai.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b
 https://t.me/proxy?server=edge.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d
+https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=mt1-ge.sharedocs.online&port=443&secret=ee90ed4263c6ea40b404f7a926a8d2cf526d74312d67652e7368617265646f63732e6f6e6c696e65
 https://t.me/proxy?server=pinklove.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b
 https://t.me/proxy?server=pub.ultra-fast.cc&port=443&secret=ee2cdd8e1ea355864f83c58018989f3ff47075622e756c7472612d666173742e6363
