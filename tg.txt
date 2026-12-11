@@ -3,7 +3,6 @@ https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302
 https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
 https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-https://t.me/webproxy?server=2042.cc.cd&secret=dd3e2ddf7452f195096c96be0623161b4a
 https://t.me/webproxy?server=animals.independence.surf&secret=dd8c8e46d0f8330d5a19aff107c088bc36
 https://t.me/webproxy?server=api.surfweb.biz%2F7fbc593daa45&secret=cN3I4-lXJVcEr32VHASsAs-x
 https://t.me/webproxy?server=boberlox.site&secret=dd9a04242727dfa0a4a7c77e7813929c01
