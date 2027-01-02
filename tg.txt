@@ -20,10 +20,9 @@ https://t.me/proxy?server=pub.ultra-fast.cc&port=443&secret=ee7064d2301f23ab016f
 https://t.me/proxy?server=shared.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275
 https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 https://t.me/proxy?server=vector1.lanternmoss.top&port=8443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275
-https://t.me/webproxy?server=animals.independence.surf&secret=dd8c8e46d0f8330d5a19aff107c088bc36
-https://t.me/webproxy?server=cordon1mk.ddproxy.xyz&secret=dd324aaf2251c305f3fd59a7386cef8559
 https://t.me/webproxy?server=kokor.stream&secret=dde5544cb710bae52b8bcbc05375921c16
 https://t.me/webproxy?server=mtproto.win&secret=dde5544cb710bae52b8bcbc05375921c16
+https://t.me/webproxy?server=robhack.dev%2Fljkdta2vatkfazjg&secret=cMRErNo_hetbPIpe3hD8GHo
 https://t.me/webproxy?server=rus.evpn.me%2F0a74dd372669d62e&secret=cOleMfedvI0fLMhsTTDV8w8
 https://t.me/webproxy?server=tgm.kz.ci&secret=dd71d3f971ba2657948a2e25740a0b9c80
 https://t.me/webproxy?server=web.tgda.click&secret=dd0e86906e090297fbdf7be24af834d882
